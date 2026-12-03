@@ -9,7 +9,7 @@ env:
   REGISTRY: ghcr.io
   IMAGE_NAME: aiinhome-aivista/agent14_fe
   CONTAINER_NAME: agent-14-fe
-  HOST_PORT: 3064
+  HOST_PORT: 3063
   CONTAINER_PORT: 80
 
 jobs:
